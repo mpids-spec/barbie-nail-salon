@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbie Nail &amp; Massage - Nail Salon &amp; Massage in Inglewood, Calgary</title>
+  <meta name="description" content="Barbie Nail and Massage in Inglewood, Calgary. Manicure, pedicure, gel extensions, RMT massage and waxing. 100 Sample Street. Book online or call (000) 000-0000.">
+  <link rel="canonical" href="https://example.com/">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- social preview card (WhatsApp, Instagram, Facebook, iMessage) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Barbie Nail &amp; Massage - Inglewood, Calgary">
+  <meta property="og:description" content="Manicure, pedicure, gel extensions, RMT massage and waxing. Book online or call (000) 000-0000.">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:image" content="https://example.com/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- tells Google this is a nail salon: address, hours, phone -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NailSalon",
+    "name": "Barbie Nail and Massage",
+    "image": "https://example.com/images/og-image.jpg",
+    "url": "https://example.com/",
+    "telephone": "+1-000-000-0000",
+    "email": "hello@example.com",
+    "priceRange": "$10-$200",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "100 Sample Street",
+      "addressLocality": "Calgary",
+      "addressRegion": "AB",
+      "postalCode": "T2G 0T2",
+      "addressCountry": "CA"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday"],
+        "opens": "10:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "10:00",
+        "closes": "21:00"
+      }
+    ],
+    "sameAs": ["https://www.instagram.com/example/"]
+  }
+  </script>
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Pacifico&display=swap" rel="stylesheet">
+  <!-- the hero photo is in CSS; preload lets the browser start it immediately -->
+  <link rel="preload" as="image" href="images/salon-pedicure-chairs.webp" fetchpriority="high">
+
+  <!-- icon fonts load without blocking the first paint (icons pop in a moment later) -->
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+  </noscript>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- sentinel: watched by JS to switch the header to solid once you scroll -->
+  <div id="top-sentinel" aria-hidden="true"></div>
+
+  <!-- mobile companion: thin pink bar that fills as you scroll -->
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-fill"></div></div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-icon" src="images/logo-icon.png" alt="" width="40" height="40">
+        <span class="brand-script">Barbie</span>
+        <span class="brand-caps">Nail and Massage</span>
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="#services">Nails</a>
+        <a href="#massage">Massage</a>
+        <a href="#waxing">Waxing</a>
+        <a href="#gallery">Salon</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+10000000000"><i class="ph ph-phone"></i>(000) 000-0000</a>
+        <a class="btn btn-solid" href="#" target="_blank" rel="noopener">Book Now</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <i class="ph ph-list"></i>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+      <a href="#services">Nails</a>
+      <a href="#massage">Massage</a>
+      <a href="#waxing">Waxing</a>
+      <a href="#gallery">Salon</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn-solid" href="#" target="_blank" rel="noopener">Book Now</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-photo" role="img" aria-label="Pedicure lounge at Barbie Nail and Massage"></div>
+      <div class="hero-inner">
+        <div class="hero-panel reveal">
+          <p class="hero-eyebrow">Nails &middot; Massage &middot; Waxing</p>
+          <h1 class="hero-title">
+            <span class="hero-script" aria-label="Barbie">
+              <span class="l" style="--i:0" aria-hidden="true">B</span><span class="l" style="--i:1" aria-hidden="true">a</span><span class="l" style="--i:2" aria-hidden="true">r</span><span class="l" style="--i:3" aria-hidden="true">b</span><span class="l" style="--i:4" aria-hidden="true">i</span><span class="l" style="--i:5" aria-hidden="true">e</span>
+            </span>
+            <span class="hero-caps">Nail and Massage</span>
+          </h1>
+          <p class="hero-tagline">Relax. Pamper. Shine.</p>
+          <ul class="hero-info">
+            <li><i class="ph ph-clock"></i>Mon-Tue 10-19, Wed-Sun 10-21</li>
+            <li><i class="ph ph-phone"></i><a href="tel:+10000000000">(000) 000-0000</a></li>
+            <li><i class="ph ph-map-pin"></i><a href="https://maps.google.com/?q=Calgary" target="_blank" rel="noopener">100 Sample Street, Calgary</a></li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-solid btn-lg" href="#" target="_blank" rel="noopener">Book Now</a>
+            <a class="btn btn-ghost btn-lg" href="#services">See Prices</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ANNOUNCEMENT ============ -->
+    <section class="announce">
+      <div class="container narrow reveal">
+        <p class="announce-script">Our renovation is done</p>
+        <h2 class="announce-title">Come see the new look of our salon</h2>
+        <p class="announce-body">
+          We can't wait to welcome you back. Come relax, get pampered,
+          and enjoy our refreshed space in Inglewood.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about">
+      <div class="container about-grid">
+        <figure class="about-photo reveal">
+          <img src="images/salon-window.webp" alt="Manicure stations by the window" loading="lazy">
+        </figure>
+        <div class="about-copy reveal">
+          <h2 class="section-title">A little salon that does it all</h2>
+          <p>
+            Nails, massage and waxing under one roof. Our team works with
+            Shellac, hard gel and Gel X, and our massage services include
+            registered massage therapy for insurance receipts.
+          </p>
+          <ul class="about-list">
+            <li><i class="ph ph-paint-brush"></i>Shellac, Gel X extensions and nail art</li>
+            <li><i class="ph ph-hand-heart"></i>RMT and non-RMT massage, Tui Na, lymphatic</li>
+            <li><i class="ph ph-baby"></i>Kid friendly, with kids' pricing on every service</li>
+            <li><i class="ph ph-flower-lotus"></i>Waxing for face and body</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NAIL SERVICES ============ -->
+    <!-- every price row links to that exact service on Setmore -->
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="section-title center reveal">Nail Services</h2>
+        <p class="section-sub center reveal">Tap any service to book it online.</p>
+
+        <div class="tabs reveal" role="tablist" aria-label="Nail services">
+          <button class="tab is-active" role="tab" aria-selected="true" data-tab="manicure">Manicure</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="premium">Premium Gel</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="pedicure">Pedicure</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="pairs">Mani + Pedi</button>
+        </div>
+
+        <!-- Manicure -->
+        <div class="tab-panel is-active" id="panel-manicure" role="tabpanel">
+          <div class="menu-grid">
+            <figure class="menu-photo">
+              <img src="images/nails-manicure.webp" alt="Soft yellow manicure" loading="lazy">
+            </figure>
+            <div class="menu-lists">
+              <div class="menu-group">
+                <h3>Manicure</h3>
+                <ul>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Basic Manicure, regular</span><b>$35</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Basic Manicure, Shellac</span><b>$45</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Essential Manicure, regular</span><b>$45</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Essential Manicure, Shellac</span><b>$55</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Hard Gel Finish</span><b>$10</b></a></li>
+                </ul>
+              </div>
+              <div class="menu-group">
+                <h3>Kids</h3>
+                <ul>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Kid's Manicure, regular</span><b>$20</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Kid's Manicure, Shellac</span><b>$30</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Kid's Color Change, regular</span><b>$15</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Kid's Color Change, Shellac</span><b>$20</b></a></li>
+                </ul>
+              </div>
+              <div class="menu-group">
+                <h3>Removal</h3>
+                <ul>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Hand Color Removal, Shellac</span><b>$10</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Hand Color Removal, artificial</span><b>$25</b></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Premium Gel -->
+        <div class="tab-panel" id="panel-premium" role="tabpanel" hidden>
+          <div class="menu-grid">
+            <figure class="menu-photo">
+              <img src="images/nails-premium.webp" alt="Gel extensions with french tips" loading="lazy">
+            </figure>
+            <div class="menu-lists">
+              <div class="menu-group">
+                <h3>Gel &amp; Extensions</h3>
+                <ul>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Gel Overlay</span><b>$75</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Gel Extension / Gel X</span><b>$80+</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Gel Fill</span><b>$65</b></a></li>
+                </ul>
+              </div>
+              <div class="menu-group">
+                <h3>Art</h3>
+                <ul>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Art Design: French, Ombre, Chrome or Cat Eye</span><b>$20</b></a></li>
+                </ul>
+              </div>
+              <p class="menu-note">
+                Removal of work from another salon, done with your service:
+                $10 for artificial, $5 for Shellac.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pedicure -->
+        <div class="tab-panel" id="panel-pedicure" role="tabpanel" hidden>
+          <div class="menu-grid">
+            <figure class="menu-photo">
+              <img src="images/salon-pedicure-chairs.webp" alt="Pedicure lounge with massage chairs" loading="lazy">
+            </figure>
+            <div class="menu-lists">
+              <div class="menu-group">
+                <h3>Pedicure</h3>
+                <ul>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Basic Pedicure, regular</span><b>$40</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Basic Pedicure, Shellac</span><b>$50</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Essential Pedicure, regular</span><b>$50</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Essential Pedicure, Shellac</span><b>$60</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Detox Pedicure, regular</span><b>$60</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Detox Pedicure, Shellac</span><b>$70</b></a></li>
+                </ul>
+              </div>
+              <div class="menu-group">
+                <h3>Kids</h3>
+                <ul>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Kid's Pedicure, regular</span><b>$30</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Kid's Pedicure, Shellac</span><b>$40</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Kid's Toe Color Change, regular</span><b>$15</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Kid's Toe Color Change, Shellac</span><b>$25</b></a></li>
+                </ul>
+              </div>
+              <div class="menu-group">
+                <h3>Removal</h3>
+                <ul>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Toe Color Removal, Shellac</span><b>$10</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Toe Color Removal, artificial</span><b>$15</b></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pairs -->
+        <div class="tab-panel" id="panel-pairs" role="tabpanel" hidden>
+          <div class="menu-grid">
+            <figure class="menu-photo">
+              <img src="images/nails-pedicure.webp" alt="Nail art with blue dolphin design" loading="lazy">
+            </figure>
+            <div class="menu-lists">
+              <div class="menu-group">
+                <h3>Mani &amp; Pedi Quick Pairs</h3>
+                <ul>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Basic pair, regular</span><b>$70</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Basic pair, Shellac</span><b>$85</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Essential pair, regular</span><b>$80</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Essential pair, Shellac</span><b>$100</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Detox pair, regular</span><b>$90</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Detox pair, Shellac</span><b>$110</b></a></li>
+                </ul>
+              </div>
+              <div class="menu-group">
+                <h3>Kids Quick Pairs (under 10)</h3>
+                <ul>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Regular Mani &amp; Pedi</span><b>$40</b></a></li>
+                  <li><a href="#" target="_blank" rel="noopener"><span>Shellac Pedi &amp; Mani</span><b>$60</b></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ OUR WORK ============ -->
+    <section class="work" id="work">
+      <div class="container">
+        <h2 class="section-title center reveal">Our Work</h2>
+        <p class="section-sub center reveal">
+          Fresh sets by our nail techs. More every week on
+          <a class="work-insta" href="https://www.instagram.com/example/" target="_blank" rel="noopener">Instagram</a>.
+        </p>
+        <div class="work-grid reveal">
+          <img src="images/work-1.webp" alt="Tiger print nails with glitter" loading="lazy">
+          <img src="images/work-2.webp" alt="Red nails with star accents" loading="lazy">
+          <img src="images/work-3.webp" alt="Black french tips with gems" loading="lazy">
+          <img src="images/work-4.webp" alt="Nude almond nails" loading="lazy">
+          <img src="images/work-5.webp" alt="Pearl glazed nails" loading="lazy">
+          <img src="images/work-6.webp" alt="Classic white french tips" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MASSAGE ============ -->
+    <section class="massage" id="massage">
+      <div class="container">
+        <h2 class="section-title center reveal">Massage Services</h2>
+        <p class="section-sub center reveal">
+          Tap to book online. Registered massage therapy receipts available for RMT services.
+        </p>
+
+        <div class="massage-photos reveal">
+          <img src="images/massage-1.webp" alt="Leg massage" loading="lazy">
+          <img src="images/massage-2.webp" alt="Back massage" loading="lazy">
+          <img src="images/massage-3.webp" alt="Shoulder massage" loading="lazy">
+        </div>
+
+        <div class="massage-cards">
+          <article class="price-card reveal">
+            <h3>Reflexology</h3>
+            <ul>
+              <li><a href="#" target="_blank" rel="noopener"><span>30 min, non-RMT</span><b>$60</b></a></li>
+              <li><a href="#" target="_blank" rel="noopener"><span>60 min, non-RMT</span><b>$80</b></a></li>
+              <li><a href="#" target="_blank" rel="noopener"><span>75 min, non-RMT</span><b>$90</b></a></li>
+              <li><a href="#" target="_blank" rel="noopener"><span>90 min, non-RMT</span><b>$120</b></a></li>
+              <li><a href="#" target="_blank" rel="noopener"><span>30 min, RMT</span><b>$70</b></a></li>
+              <li><a href="#" target="_blank" rel="noopener"><span>60 min, RMT</span><b>$115</b></a></li>
+              <li><a href="#" target="_blank" rel="noopener"><span>75 min, RMT</span><b>$135</b></a></li>
+              <li><a href="#" target="_blank" rel="noopener"><span>90 min, RMT</span><b>$150</b></a></li>
+            </ul>
+          </article>
+          <article class="price-card reveal">
+            <h3>RMT Massage</h3>
+            <ul>
+              <li><a href="#" target="_blank" rel="noopener"><span>30 min</span><b>$60</b></a></li>
+              <li><a href="#" target="_blank" rel="noopener"><span>45 min</span><b>$90</b></a></li>
+              <li><a href="#" target="_blank" rel="noopener"><span>60 min</span><b>$100</b></a></li>
+              <li><a href="#" target="_blank" rel="noopener"><span>90 min</span><b>$150</b></a></li>
+              <li><a href="#" target="_blank" rel="noopener"><span>120 min</span><b>$200</b></a></li>
+            </ul>
+          </article>
+          <article class="price-card reveal">
+            <h3>Tui Na &amp; Lymphatic</h3>
+            <ul>
+              <li><a href="#" target="_blank" rel="noopener"><span>Tui Na, 60 min</span><b>$110</b></a></li>
+              <li><a href="#" target="_blank" rel="noopener"><span>Tui Na, 90 min</span><b>$150</b></a></li>
+              <li><a href="#" target="_blank" rel="noopener"><span>Lymphatic, 60 min</span><b>$115</b></a></li>
+              <li><a href="#" target="_blank" rel="noopener"><span>Lymphatic, 90 min</span><b>$150</b></a></li>
+            </ul>
+          </article>
+          <article class="price-card reveal">
+            <h3>Add-ons</h3>
+            <ul>
+              <li><a href="#" target="_blank" rel="noopener"><span>Hot Stone upgrade</span><b>$20</b></a></li>
+              <li><a href="#" target="_blank" rel="noopener"><span>Cupping upgrade</span><b>$20</b></a></li>
+              <li><a href="#" target="_blank" rel="noopener"><span>RMT Foot Massage, 60 min</span><b>$115</b></a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WAXING ============ -->
+    <section class="waxing" id="waxing">
+      <div class="container">
+        <h2 class="section-title center reveal">Waxing</h2>
+        <div class="waxing-grid">
+          <div class="waxing-side reveal">
+            <div class="menu-group">
+              <h3>Face</h3>
+              <ul>
+                <li><a href="#" target="_blank" rel="noopener"><span>Eyebrow</span><b>$15</b></a></li>
+                <li><a href="#" target="_blank" rel="noopener"><span>Upper Lip</span><b>$10</b></a></li>
+                <li><a href="#" target="_blank" rel="noopener"><span>Chin</span><b>$10</b></a></li>
+                <li><a href="#" target="_blank" rel="noopener"><span>Side Face</span><b>$10</b></a></li>
+                <li><a href="#" target="_blank" rel="noopener"><span>Full Face</span><b>$40</b></a></li>
+              </ul>
+            </div>
+            <div class="menu-group">
+              <h3>Bikini</h3>
+              <ul>
+                <li><a href="#" target="_blank" rel="noopener"><span>Bikini</span><b>$35</b></a></li>
+                <li><a href="#" target="_blank" rel="noopener"><span>Extended Bikini, design</span><b>$45</b></a></li>
+                <li><a href="#" target="_blank" rel="noopener"><span>Brazilian</span><b>$70+</b></a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="waxing-body reveal">
+            <div class="menu-group">
+              <h3>Body</h3>
+              <ul class="two-col">
+                <li><a href="#" target="_blank" rel="noopener"><span>Fingers</span><b>$15</b></a></li>
+                <li><a href="#" target="_blank" rel="noopener"><span>Toes</span><b>$15</b></a></li>
+                <li><a href="#" target="_blank" rel="noopener"><span>Under Arm</span><b>$20</b></a></li>
+                <li><a href="#" target="_blank" rel="noopener"><span>Half Arm</span><b>$30</b></a></li>
+                <li><a href="#" target="_blank" rel="noopener"><span>Full Arm</span><b>$45</b></a></li>
+                <li><a href="#" target="_blank" rel="noopener"><span>Half Leg</span><b>$40</b></a></li>
+                <li><a href="#" target="_blank" rel="noopener"><span>Full Leg</span><b>$65</b></a></li>
+                <li><a href="#" target="_blank" rel="noopener"><span>Chest</span><b>$35</b></a></li>
+                <li><a href="#" target="_blank" rel="noopener"><span>Full Front</span><b>$65</b></a></li>
+                <li><a href="#" target="_blank" rel="noopener"><span>Upper Back</span><b>$40</b></a></li>
+                <li><a href="#" target="_blank" rel="noopener"><span>Full Back</span><b>$60</b></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <h2 class="section-title center reveal">Our refreshed space</h2>
+        <div class="gallery-bento reveal">
+          <img class="cell-big" src="images/salon-pedicure-chairs.webp" alt="Pedicure lounge with massage chairs" loading="lazy">
+          <img src="images/salon-room-1.webp" alt="Massage room" loading="lazy">
+          <img src="images/salon-room-2.webp" alt="Private massage room" loading="lazy">
+          <img src="images/salon-mani-station.webp" alt="Manicure stations" loading="lazy">
+          <img src="images/salon-window.webp" alt="Salon by the window" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <h2 class="section-title center reveal">What our clients say</h2>
+        <p class="reviews-stars center reveal" aria-label="Rated five stars on Google">
+          <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+        </p>
+        <div class="reviews-row reveal">
+          <blockquote class="review-card">
+              <p>Sample review: Great service and a very clean salon.</p>
+              <footer>Google review</footer>
+          </blockquote>
+          <blockquote class="review-card">
+              <p>Sample review: Friendly staff and beautiful results.</p>
+              <footer>Google review</footer>
+          </blockquote>
+          <blockquote class="review-card">
+              <p>Sample review: Relaxing visit, I will be back.</p>
+              <footer>Google review</footer>
+          </blockquote>
+          <blockquote class="review-card">
+              <p>Sample review: Careful work and fair timing.</p>
+              <footer>Google review</footer>
+          </blockquote>
+          <blockquote class="review-card">
+              <p>Sample review: Lovely atmosphere and attention to detail.</p>
+              <footer>Google review</footer>
+          </blockquote>
+          <blockquote class="review-card">
+              <p>Sample review: My nails looked great for weeks.</p>
+              <footer>Google review</footer>
+          </blockquote>
+        </div>
+        <p class="reviews-more reveal">
+          <a class="btn btn-ghost-dark" href="https://maps.google.com/?q=Barbie+Nail+and+Massage+100+Sample+Street+Calgary" target="_blank" rel="noopener">Read More on Google</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ VISIT + CONTACT FORM ============ -->
+    <section class="visit" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-copy reveal">
+          <p class="visit-script">Book your visit</p>
+          <h2 class="visit-title">We are in Inglewood, Calgary</h2>
+          <ul class="visit-info">
+            <li><i class="ph ph-clock"></i>Mon-Tue: 10:00-19:00</li>
+            <li><i class="ph ph-clock"></i>Wed-Sun: 10:00-21:00</li>
+            <li><i class="ph ph-map-pin"></i><a href="https://maps.google.com/?q=Calgary" target="_blank" rel="noopener">100 Sample Street, Calgary, AB T2G 0T2</a></li>
+            <li><i class="ph ph-phone"></i><a href="tel:+10000000000">(000) 000-0000</a></li>
+            <li><i class="ph ph-envelope-simple"></i><a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><i class="ph ph-instagram-logo"></i><a href="https://www.instagram.com/example/" target="_blank" rel="noopener">@example</a></li>
+          </ul>
+          <div class="visit-actions">
+            <a class="btn btn-solid btn-lg" href="#" target="_blank" rel="noopener">Book Now</a>
+            <a class="btn btn-ghost-dark btn-lg" href="https://maps.google.com/?q=100+Sample+Street+Calgary+AB+T2G+0T2" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <h3>Or send us a request</h3>
+          <p class="form-hint">We will get back to you to confirm a time.</p>
+          <div class="form-field">
+            <label for="cf-name">Name</label>
+            <input id="cf-name" name="name" type="text" required autocomplete="name">
+            <p class="field-error" hidden>Please enter your name.</p>
+          </div>
+          <div class="form-field">
+            <label for="cf-phone">Phone</label>
+            <input id="cf-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel">
+            <p class="field-error" hidden>Please enter your phone number.</p>
+          </div>
+          <div class="form-field">
+            <label for="cf-service">Service</label>
+            <select id="cf-service" name="service">
+              <option>Manicure</option>
+              <option>Pedicure</option>
+              <option>Gel Extensions / Gel X</option>
+              <option>Massage</option>
+              <option>Waxing</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="cf-message">Message (optional)</label>
+            <textarea id="cf-message" name="message" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn-solid btn-lg form-submit" id="form-submit">Send Request</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+
+      <div class="container visit-map reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s100+Sample+Street,+Calgary,+AB+T2G+0T2!6i15"
+          title="Barbie Nail and Massage on Google Maps"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-script">Barbie</span>
+        <span class="brand-caps">Nail and Massage</span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#services">Nails</a>
+        <a href="#massage">Massage</a>
+        <a href="#waxing">Waxing</a>
+        <a href="#gallery">Salon</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/example/" target="_blank" rel="noopener" aria-label="Barbie Nail and Massage on Instagram">
+          <i class="ph ph-instagram-logo"></i>
+        </a>
+      </div>
+      <p class="footer-hours">Mon-Tue 10:00-19:00 &middot; Wed-Sun 10:00-21:00</p>
+      <p class="footer-copy">&copy; 2026 Barbie Nail and Massage &middot; 100 Sample Street, Calgary &middot; <a href="privacy.html">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+  <!-- journey: dots on the right that follow the visitor down the page -->
+  <nav class="journey" id="journey" aria-label="Page sections">
+    <div class="journey-track" aria-hidden="true"><div class="journey-fill"></div></div>
+    <a class="journey-dot is-active" href="#hero" data-section="hero"><i class="ph ph-sparkle"></i><span>Welcome</span></a>
+    <a class="journey-dot" href="#services" data-section="services"><i class="ph ph-sparkle"></i><span>Nails</span></a>
+    <a class="journey-dot" href="#massage" data-section="massage"><i class="ph ph-sparkle"></i><span>Massage</span></a>
+    <a class="journey-dot" href="#waxing" data-section="waxing"><i class="ph ph-sparkle"></i><span>Waxing</span></a>
+    <a class="journey-dot" href="#gallery" data-section="gallery"><i class="ph ph-sparkle"></i><span>Salon</span></a>
+    <a class="journey-dot" href="#visit" data-section="visit"><i class="ph ph-sparkle"></i><span>Contact</span></a>
+  </nav>
+
+  <!-- floating book button, appears after the hero -->
+  <a class="fab" id="fab" href="#" target="_blank" rel="noopener" aria-label="Book Now online">
+    <i class="ph ph-calendar-check"></i>
+    <span>Book<br>Now</span>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>>
+  <script src="js/main.js"></script>
+</body>
+</html>
